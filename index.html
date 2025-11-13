@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>WindBorne Constellation Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity=""
+    crossorigin=""
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>WindBorne Constellation – Last 24h</h1>
+      <p>Live balloon positions + weather (via Open-Meteo)</p>
+    </header>
+
+    <main>
+      <section id="map-section">
+        <div id="map"></div>
+      </section>
+
+      <section id="info-panel">
+        <h2>Selected Balloon</h2>
+        <select id="balloon-select">
+          <option value="">Select a balloon</option>
+        </select>
+
+        <div id="balloon-details">
+          <p><strong>ID:</strong> <span id="balloon-id">–</span></p>
+          <p><strong>Last position:</strong> <span id="balloon-pos">–</span></p>
+          <p><strong>Age of track:</strong> <span id="balloon-age">–</span></p>
+
+          <h3>Current Weather</h3>
+          <p><strong>Temperature:</strong> <span id="weather-temp">–</span></p>
+          <p><strong>Windspeed:</strong> <span id="weather-wind">–</span></p>
+          <p><strong>Weather Code:</strong> <span id="weather-code">–</span></p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity=""
+    crossorigin=""
+  ></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
